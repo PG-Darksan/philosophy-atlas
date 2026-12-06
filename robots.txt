@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://philosophy-atlas.hisator-notebook.com/sitemap.xml
