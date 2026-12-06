@@ -2,7 +2,7 @@
 
 古代ギリシャ・インド・中国・イスラム哲学・中世欧州・近代・現代思想・日本哲学まで、**2600年の哲学を一望・体験できる総合Web学習サイト**です。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/philosophy-atlas/
+- **公開URL（GitHub Pages）**: https://philosophy-atlas.hisator-notebook.com/
 - **スポンサー広告**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主な機能
