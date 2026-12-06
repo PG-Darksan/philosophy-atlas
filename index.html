@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>哲学アトラス — PHILOSOPHY ATLAS | 世界哲学と東洋思想の総合書庫</title>
+    <meta
+      name="description"
+      content="古代ギリシャ・東洋哲学・イスラム哲学・日本哲学から近代・現代思想まで、2600年の哲学史を6大分野・時代年表・35人の哲学者事典・思想系統図・思考実験ラボ・用語辞典・哲学検定で体系的に学べるWeb学習サイト。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="哲学アトラス — PHILOSOPHY ATLAS | 世界哲学と東洋思想の総合書庫" />
+    <meta
+      property="og:description"
+      content="ソクラテス・プラトン・釈迦・孔子・道元・デカルト・カント・ニーチェ・西田幾多郎・フーコーまで。2600年の哲学を年表・系統図・思考実験ラボ・クイズで一望する。"
+    />
+    <meta property="og:url" content="https://pg-darksan.github.io/philosophy-atlas/" />
+    <meta property="og:image" content="https://pg-darksan.github.io/philosophy-atlas/assets/hero-philosophy.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://pg-darksan.github.io/philosophy-atlas/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+    <!-- ====================================================================
+         HEADER
+         ==================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-link" href="#top" aria-label="哲学アトラス トップへ戻る">
+          <span class="brand-seal" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="14" stroke="#F6F2EA" stroke-width="3.4" />
+              <line x1="32" y1="10" x2="32" y2="54" stroke="#D15A45" stroke-width="3.8" stroke-linecap="round" />
+              <line x1="24" y1="11" x2="40" y2="11" stroke="#C59B57" stroke-width="2.2" stroke-linecap="round" />
+              <line x1="24" y1="53" x2="40" y2="53" stroke="#C59B57" stroke-width="2.2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">哲学アトラス</span>
+            <span class="brand-sub">Philosophy Atlas</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="メインナビゲーション">
+          <a class="nav-link" href="#branches">6大分野</a>
+          <a class="nav-link" href="#timeline">哲学史年表</a>
+          <a class="nav-link" href="#philosophers">哲学者事典</a>
+          <a class="nav-link" href="#lineage">思想系統図</a>
+          <a class="nav-link" href="#thought-experiments">思考実験</a>
+          <a class="nav-link" href="#glossary">用語・対立</a>
+          <a class="nav-link" href="#quiz">哲学検定</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="header-counter" href="#visitor-counter" title="来客数カウンター詳細を見る">
+            <span class="header-counter-label">累計来客</span>
+            <span class="header-counter-num" id="header-visitor-count">---</span>
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="メニューを開く"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-label="モバイルナビゲーション">
+      <div class="mobile-nav-list">
+        <a class="nav-link" href="#branches">I. 哲学とは何か・6大分野</a>
+        <a class="nav-link" href="#timeline">II. 2600年の哲学史年表</a>
+        <a class="nav-link" href="#philosophers">III. 世界の哲学者事典（35人）</a>
+        <a class="nav-link" href="#lineage">IV. 思想の系譜・影響ネットワーク図</a>
+        <a class="nav-link" href="#thought-experiments">V. 思考実験インタラクティブ・ラボ</a>
+        <a class="nav-link" href="#glossary">VI. 哲学用語辞典 ＆ 二項対立マップ</a>
+        <a class="nav-link" href="#quiz">VII. 哲学検定・4択クイズ</a>
+        <a class="nav-link" href="#visitor-counter">来客数カウンター詳細</a>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- ====================================================================
+           HERO SECTION
+           ==================================================================== -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-kicker">PHILOSOPHIA · 紀元前6世紀 — 21世紀</p>
+            <h1 class="hero-title">
+              人はなぜ問い続けるのか
+              <span class="hero-title-sub">西洋・東洋・日本思想を貫く2600年の哲学を一望する</span>
+            </h1>
+            <p class="hero-lead">
+              「哲学（Philosophia）」の原義は<strong>知を愛すること</strong>。当たり前を疑い、世界の成り立ち・知識の根拠・善い生き方・公正な社会を問い抜いてきた人類の思索を、時代年表・35人の哲学者事典・思想系統図・体験型の思考実験ラボで体系的にまとめました。
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#philosophers">哲学者事典を探索する</a>
+              <a class="btn btn-secondary" href="#thought-experiments">思考実験に挑戦する</a>
+              <a class="btn btn-ghost" href="#quiz">哲学検定へ</a>
+            </div>
+
+            <div class="hero-stats-strip" aria-label="アーカイブ収録数">
+              <div class="hero-stat-item">
+                <span class="hero-stat-value">35</span>
+                <span class="hero-stat-label">西洋・東洋・日本の哲学者</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat-value">6</span>
+                <span class="hero-stat-label">主要分野 ＆ 時代区分</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat-value">6</span>
+                <span class="hero-stat-label">対話型・思考実験ラボ</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat-value">24</span>
+                <span class="hero-stat-label">重要用語 ＆ 検定問題</span>
+              </div>
+            </div>
+
+            <!-- Real-Time Visitor Counter Strip -->
+            <div class="hero-visitor-bar" aria-label="リアルタイム来客数カウンター">
+              <div class="vc-metrics">
+                <div class="vc-metric">
+                  <span class="vc-metric-label">累計来客数</span>
+                  <span class="vc-metric-val is-accent" id="hero-visitor-count">---</span>
+                </div>
+                <div class="vc-metric">
+                  <span class="vc-metric-label">本日(JST)</span>
+                  <span class="vc-metric-val" id="today-visitor-count">---</span>
+                </div>
+                <div class="vc-metric">
+                  <span class="vc-metric-label">あなたの訪問</span>
+                  <span class="vc-metric-val" id="personal-visit-count">1</span>
+                </div>
+              </div>
+              <div class="vc-status">
+                <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+                <span id="vc-status-note">集計データを読み込み中…</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-plate-col">
+            <figure class="museum-plate">
+              <div class="museum-plate-frame">
+                <img
+                  src="./assets/hero-philosophy.jpg"
+                  width="1200"
+                  height="896"
+                  alt="古代ギリシャの列柱・渾天儀と東洋の松・石灯籠・知恵の梟が向かい合う哲学アトラスの象徴挿絵"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>
+                <span>アテネの対話から東洋の省察へ — 東西思想の邂逅</span>
+                <span class="plate-index">FIG. 01</span>
+              </figcaption>
+            </figure>
+
+            <div class="daily-inquiry-card" aria-live="polite">
+              <div class="daily-inquiry-head">
+                <span class="daily-inquiry-label">TODAY'S INQUIRY · 今日の問い</span>
+                <button type="button" class="daily-inquiry-next" id="daily-inquiry-next">別の問いを見る ↻</button>
+              </div>
+              <p class="daily-inquiry-q" id="daily-inquiry-q"></p>
+              <p class="daily-inquiry-hint" id="daily-inquiry-hint"></p>
+              <div class="daily-inquiry-foot">
+                <button type="button" class="daily-inquiry-link" id="daily-inquiry-link"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION I: SIX CORE BRANCHES
+           ==================================================================== -->
+      <section class="section" id="branches">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <div class="section-num">CHAPTER I · 哲学の全体像</div>
+              <h2 class="section-title">哲学の6大主要分野 — 何をどう問う学問か</h2>
+              <p class="section-desc">
+                哲学は単なる抽象論ではなく、「存在」「認識」「倫理」「論理」「社会」「実存」という6つの大きな問いから世界と自分を捉え直す知の地図です。
+              </p>
+            </div>
+          </div>
+
+          <div class="branches-layout">
+            <div class="branch-tabs" id="branch-tabs" role="tablist" aria-label="哲学の6大分野"></div>
+            <div class="branch-panel" id="branch-panel" role="tabpanel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION II: 2,600-YEAR TIMELINE
+           ==================================================================== -->
+      <section class="section section-muted" id="timeline">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <div class="section-num">CHAPTER II · 歴史の俯瞰</div>
+              <h2 class="section-title">2600年の哲学史インタラクティブ年表</h2>
+              <p class="section-desc">
+                古代の枢軸時代から中世の理性・禅、近世の科学革命、19世紀の体系と反逆、20〜21世紀の言語・権力・AI倫理まで、時代を切り替えて思想の大きなうねりを辿れます。
+              </p>
+            </div>
+          </div>
+
+          <div class="era-selector" id="era-selector" aria-label="哲学史の時代選択"></div>
+          <div class="timeline-stage" id="timeline-stage"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION III: PHILOSOPHERS ENCYCLOPEDIA
+           ==================================================================== -->
+      <section class="section" id="philosophers">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <div class="section-num">CHAPTER III · 哲学者アーカイブ</div>
+              <h2 class="section-title">世界・東洋・日本の哲学者事典（厳選35人）</h2>
+              <p class="section-desc">
+                キーワード検索や地域・時代・専門分野で絞り込み、カードをクリックすると名言・核心概念・主著・影響関係・現代との接点を詳しく読めます。
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-toolbar">
+            <div class="filter-top-row">
+              <div class="search-field">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="16.5" y1="16.5" x2="21" y2="21" />
+                </svg>
+                <label class="sr-only" for="philosopher-search">哲学者や概念を検索</label>
+                <input
+                  type="search"
+                  id="philosopher-search"
+                  placeholder="名前・概念・キーワードで検索（例：イデア、カント、空、実存、パノプティコン）"
+                />
+              </div>
+
+              <select class="select-control" id="era-filter" aria-label="時代で絞り込み">
+                <option value="all">すべての時代</option>
+                <option value="ancient">古代（〜5世紀）</option>
+                <option value="medieval">中世（5〜15世紀）</option>
+                <option value="early-modern">近世・啓蒙（16〜18世紀）</option>
+                <option value="19th">19世紀</option>
+                <option value="modern">20世紀〜現代</option>
+              </select>
+
+              <select class="select-control" id="branch-filter" aria-label="分野で絞り込み">
+                <option value="all">すべての分野</option>
+                <option value="metaphysics">存在論・形而上学</option>
+                <option value="epistemology">認識論</option>
+                <option value="ethics">倫理学</option>
+                <option value="logic">論理学・言語哲学</option>
+                <option value="political">社会・政治哲学</option>
+                <option value="existential">実存・東洋思想</option>
+              </select>
+            </div>
+
+            <div class="filter-pills-row">
+              <div class="pill-group" role="group" aria-label="地域・伝統フィルター">
+                <button type="button" class="filter-pill is-active" data-tradition-filter="all" aria-pressed="true">
+                  すべて
+                </button>
+                <button type="button" class="filter-pill" data-tradition-filter="western" aria-pressed="false">
+                  西洋哲学
+                </button>
+                <button type="button" class="filter-pill" data-tradition-filter="eastern" aria-pressed="false">
+                  東洋・イスラム
+                </button>
+                <button type="button" class="filter-pill" data-tradition-filter="japanese" aria-pressed="false">
+                  日本哲学
+                </button>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:12px;">
+                <select class="select-control" id="sort-filter" aria-label="並び順" style="padding:6px 10px;font-size:0.8rem;">
+                  <option value="chronological">時代順（古い順）</option>
+                  <option value="name">五十音順</option>
+                </select>
+                <span class="results-count" id="philosopher-count">35 / 35 人を表示中</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="philosopher-grid" id="philosopher-grid"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SPONSOR BANNER 1: HisatorNotebook (PR · 広告)
+           ==================================================================== -->
+      <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+        <div class="container">
+          <div class="sponsor-banner">
+            <div class="sponsor-logo-wrap">
+              <img
+                class="sponsor-logo"
+                src="./assets/hisator-logo.png"
+                width="68"
+                height="68"
+                alt="HisatorNotebook 公式アイコン"
+                decoding="async"
+              />
+              <span class="sponsor-pr-badge">PR · 広告</span>
+            </div>
+
+            <div>
+              <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+              <h2 class="sponsor-title">哲学の思想系統マップ・原典PDFへの書き込み・講義動画学習を、1つのワークスペースに。</h2>
+              <p class="sponsor-desc">
+                <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接ペン書き込み・Office / Markdown 編集・広告なしの集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆ 3大 AI CLI 連携・317資格試験対策パネルを1つに統合したオールインワン学習＆思考アプリ。哲学者の影響関係ツリー整理や、古典PDFの精読メモ、2〜4画面分割での比較研究に最適です。
+              </p>
+              <ul class="sponsor-features">
+                <li>階層マインドマップ ＆ 全体図ミニマップ</li>
+                <li>PDF ペン書込 / Office / Markdown</li>
+                <li>広告なし集中動画プレイヤー</li>
+                <li>3大AI ＆ 3大 AI CLI 統合ランチャー</li>
+                <li>2分割・4画面分割ワークスペース</li>
+              </ul>
+            </div>
+
+            <div class="sponsor-cta">
+              <a
+                class="btn btn-primary"
+                id="ad-mid-cta"
+                href="https://hisator-notebook.com/"
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+              >
+                HisatorNotebook 公式サイトを見る ↗
+              </a>
+              <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ====================================================================
+           SECTION IV: INTERACTIVE LINEAGE MAP
+           ==================================================================== -->
+      <section class="section section-muted" id="lineage">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <div class="section-num">CHAPTER IV · 知のネットワーク</div>
+              <h2 class="section-title">思想の系譜・影響ネットワーク図</h2>
+              <p class="section-desc">
+                哲学は孤立した天才の閃きではなく、先人への「継承」と「批判的応答」の連鎖です。テーマを選び、ノードをクリックして思想のつながりを可視化しましょう。
+              </p>
+            </div>
+          </div>
+
+          <div class="lineage-tabs" id="lineage-tabs" role="tablist" aria-label="思想系統図テーマ"></div>
+
+          <div class="lineage-card">
+            <div class="lineage-legend">
+              <span id="lineage-desc"></span>
+              <div class="legend-items">
+                <span class="legend-item"><span class="legend-line"></span> 継承・影響</span>
+                <span class="legend-item"><span class="legend-line is-critique"></span> 批判・対決・転回</span>
+              </div>
+            </div>
+
+            <div class="lineage-canvas-wrap">
+              <svg
+                class="lineage-svg"
+                id="lineage-svg"
+                viewBox="0 0 960 385"
+                role="img"
+                aria-label="哲学者の影響と批判関係を示す系統ネットワーク図"
+              ></svg>
+            </div>
+
+            <div class="lineage-inspector" id="lineage-inspector"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION V: INTERACTIVE THOUGHT EXPERIMENTS LAB
+           ==================================================================== -->
+      <section class="section" id="thought-experiments">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <div class="section-num">CHAPTER V · 体験する哲学</div>
+              <h2 class="section-title">思考実験インタラクティブ・ラボ</h2>
+              <p class="section-desc">
+                哲学の醍醐味は「自分ならどう判断するか」を極限状況の中で考え抜くこと。6つの古典的・現代的思考実験に回答して、あなたの思考のクセと各学派の議論を比較しましょう。
+              </p>
+            </div>
+          </div>
+
+          <figure class="thought-banner">
+            <img
+              src="./assets/thought-experiments.jpg"
+              width="1280"
+              height="714"
+              alt="洞窟の比喩・テセウスの船・倫理の天秤を描いた思考実験ラボの銅版画風イラスト"
+              decoding="async"
+            />
+            <figcaption>
+              <span>左：プラトン「洞窟の比喩」 ／ 中央：「テセウスの船」 ／ 右：倫理と正義の天秤</span>
+              <span class="plate-index">FIG. 02 · LAB PLATE</span>
+            </figcaption>
+          </figure>
+
+          <div class="thought-tabs" id="thought-tabs" role="tablist" aria-label="思考実験の選択"></div>
+          <div class="thought-stage" id="thought-stage"></div>
+          <div class="thought-profile-bar" id="thought-profile-bar" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION VI: GLOSSARY & DICHOTOMIES
+           ==================================================================== -->
+      <section class="section section-muted" id="glossary">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <div class="section-num">CHAPTER VI · 概念の道具箱</div>
+              <h2 class="section-title">哲学用語辞典 ＆ 二項対立マップ</h2>
+              <p class="section-desc">
+                哲学書やニュース・教養書で頻出する重要概念24語と、思想史を貫く7つの対立軸をコンパクトに整理しました。
+              </p>
+            </div>
+
+            <div class="subtab-switch" role="tablist" aria-label="表示切替">
+              <button type="button" class="subtab-btn is-active" id="subtab-glossary" role="tab" aria-selected="true">用語辞典（24語）</button>
+              <button type="button" class="subtab-btn" id="subtab-dichotomy" role="tab" aria-selected="false">二項対立マップ（7組）</button>
+            </div>
+          </div>
+
+          <div id="glossary-pane">
+            <div class="filter-toolbar" style="margin-bottom:20px;">
+              <div class="filter-pills-row">
+                <div class="search-field" style="flex:1;min-width:240px;">
+                  <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="7" />
+                    <line x1="16.5" y1="16.5" x2="21" y2="21" />
+                  </svg>
+                  <label class="sr-only" for="glossary-search">哲学用語を検索</label>
+                  <input type="search" id="glossary-search" placeholder="用語・意味・具体例で検索（例：コギト、空、エポケー）" />
+                </div>
+                <div class="pill-group" id="glossary-categories"></div>
+              </div>
+            </div>
+            <div class="glossary-grid" id="glossary-grid"></div>
+          </div>
+
+          <div id="dichotomy-pane" hidden>
+            <div class="dichotomy-grid" id="dichotomy-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SPONSOR BANNER 2: Compact HisatorNotebook PR Banner
+           ==================================================================== -->
+      <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook（コンパクト）">
+        <div class="container">
+          <div class="sponsor-banner is-compact">
+            <div class="sponsor-logo-wrap">
+              <img
+                class="sponsor-logo"
+                src="./assets/hisator-logo.png"
+                width="52"
+                height="52"
+                alt="HisatorNotebook 公式アイコン"
+                decoding="async"
+              />
+              <span class="sponsor-pr-badge">PR · 広告</span>
+            </div>
+
+            <div>
+              <h2 class="sponsor-title">読書ノートと思考整理を加速する — HisatorNotebook</h2>
+              <p class="sponsor-desc">
+                マインドマップ・PDFペン書込・Markdown・広告なし動画プレイヤー・3大AI連携を1つに統合。哲学の読書記録やリサーチの拠点に（Windows / Android）。
+              </p>
+            </div>
+
+            <div class="sponsor-cta">
+              <a
+                class="btn btn-primary btn-sm"
+                id="ad-bottom-cta"
+                href="https://hisator-notebook.com/"
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+              >
+                hisator-notebook.com へ ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ====================================================================
+           SECTION VII: PHILOSOPHY QUIZ
+           ==================================================================== -->
+      <section class="section" id="quiz">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <div class="section-num">CHAPTER VII · 理解度チェック</div>
+              <h2 class="section-title">哲学検定・4択クイズ</h2>
+              <p class="section-desc">
+                名言から哲学者を当てる「名言編」、重要概念を問う「思想・概念編」、全問からランダム出題の「総合チャレンジ」で楽しく定着させましょう。
+              </p>
+            </div>
+          </div>
+
+          <div class="quiz-shell">
+            <div class="quiz-controls">
+              <div class="pill-group" role="group" aria-label="クイズ出題モード">
+                <button type="button" class="filter-pill is-active" data-quiz-mode="all" aria-pressed="true">
+                  総合チャレンジ（ランダム10問）
+                </button>
+                <button type="button" class="filter-pill" data-quiz-mode="quotes" aria-pressed="false">
+                  名言と哲学者編（8問）
+                </button>
+                <button type="button" class="filter-pill" data-quiz-mode="concepts" aria-pressed="false">
+                  思想・概念編（8問）
+                </button>
+              </div>
+              <span style="font-size:0.82rem;color:var(--ink-3);">全24問収録 · 毎問詳細解説つき</span>
+            </div>
+
+            <div id="quiz-body"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         FOOTER & FULL VISITOR COUNTER
+         ==================================================================== -->
+    <footer class="site-footer" id="visitor-counter">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2 class="footer-brand-title">哲学アトラス — PHILOSOPHY ATLAS</h2>
+            <p class="footer-brand-desc">
+              古代ギリシャ・インド・中国・イスラム圏・中世欧州・近代・現代・日本哲学まで、2600年の思索を体系的に見渡し、自分の頭で考えるきっかけをつくる無料Web学習アーカイブです。
+            </p>
+            <div class="footer-links">
+              <a href="#top">トップへ戻る</a>
+              <a href="#branches">6大分野</a>
+              <a href="#philosophers">哲学者事典</a>
+              <a href="#thought-experiments">思考実験ラボ</a>
+              <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer"
+                >HisatorNotebook（PR） ↗</a
+              >
+              <a href="https://github.com/PG-Darksan/philosophy-atlas" target="_blank" rel="noopener noreferrer"
+                >GitHub リポジトリ ↗</a
+              >
+            </div>
+          </div>
+
+          <div class="footer-counter-card" aria-label="来客数カウンター詳細">
+            <div class="footer-counter-head">
+              <h3>来客数カウンター（Live Visitor Counter）</h3>
+              <span class="vc-status" style="color:var(--ink-on-dark-muted);">
+                <span class="vc-dot" id="footer-vc-dot" aria-hidden="true"></span>
+                <span id="footer-vc-note">接続中…</span>
+              </span>
+            </div>
+            <div class="footer-counter-grid">
+              <div class="footer-counter-box">
+                <span class="footer-counter-val is-accent" id="footer-visitor-count">---</span>
+                <span class="footer-counter-lbl">累計来客数</span>
+              </div>
+              <div class="footer-counter-box">
+                <span class="footer-counter-val" id="footer-today-count">---</span>
+                <span class="footer-counter-lbl">本日の来客数（JST）</span>
+              </div>
+              <div class="footer-counter-box">
+                <span class="footer-counter-val" id="footer-personal-count">1</span>
+                <span class="footer-counter-lbl">あなたの訪問回数</span>
+              </div>
+            </div>
+            <p class="footer-counter-note">
+              同一セッション内のリロード重複を自動除外し、全訪問者の累計および本日（日本時間）の来客数をリアルタイム集計しています。
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Philosophy Atlas (PG-Darksan) · Published on GitHub Pages</span>
+          <span>
+            Sponsored by
+            <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer"
+              >HisatorNotebook (hisator-notebook.com)</a
+            >
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ====================================================================
+         PHILOSOPHER DETAIL MODAL
+         ==================================================================== -->
+    <div
+      class="modal-backdrop"
+      id="philosopher-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-philosopher-name"
+      hidden
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <h3 class="p-card-name" id="modal-philosopher-name" style="font-size:1.45rem;margin-bottom:4px;"></h3>
+            <div id="modal-philosopher-meta" style="font-size:0.84rem;color:var(--ink-3);"></div>
+          </div>
+          <button type="button" class="modal-close" id="modal-close-btn" aria-label="詳細を閉じる">×</button>
+        </div>
+        <div class="modal-body" id="modal-dynamic-content"></div>
+      </div>
+    </div>
+
+    <script src="./data-philosophers.js"></script>
+    <script src="./data-philosophy.js"></script>
+    <script src="./counter.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
