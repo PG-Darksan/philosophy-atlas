@@ -45,19 +45,19 @@
   const STANCE_LABELS = {
     utilitarian: {
       name: "功利主義・帰結重視タイプ",
-      desc: "行為や制度が生み出す具体的な結果・幸福の総量・実用性を冷静に比較衡量するバランス感覚が際立っています。"
+      desc: "結果・幸福の総量・実用性を冷静に比較衡量するバランス感覚が強い"
     },
     deontology: {
       name: "義務論・原則尊重タイプ",
-      desc: "結果の損得に流されず、人間の尊厳・普遍的なルール・公正さの原則を大切にする一貫した倫理観を持っています。"
+      desc: "結果の損得に流されず、人間の尊厳・普遍的なルール・公正さを重んじる一貫した倫理観"
     },
     virtue: {
       name: "徳倫理・文脈実践タイプ",
-      desc: "単純な二択に収まらない現実の複雑さを見据え、当事者の関係性・身体性・実践的知恵を重んじる成熟した視点です。"
+      desc: "二択に収まらない現実の複雑さを見据え、関係性・身体性・実践的知恵を重んじる視点"
     },
     skeptic: {
       name: "懐疑論・構造批判タイプ",
-      desc: "「当たり前」の前提や言葉の枠組みそのものを問い直し、背後にある構造や関係性を鋭く見抜く探究心にあふれています。"
+      desc: "「当たり前」の前提や言葉の枠組みを問い直し、背後の構造や関係性を見抜く探究心"
     }
   };
 
@@ -402,7 +402,7 @@
       if (!list.length) {
         grid.innerHTML = `
           <div class="empty-state">
-            <p>条件に一致する哲学者が見つかりませんでした。検索語やフィルター条件を変更してみてください。</p>
+            <p>条件に一致する哲学者がいない。検索語やフィルターを変更</p>
             <button type="button" class="btn btn-secondary btn-sm" id="reset-philosopher-filters">フィルターをリセット</button>
           </div>
         `;
@@ -843,7 +843,7 @@
       const doneCount = answers.size;
       if (doneCount === 0) {
         profileEl.innerHTML = `
-          <div>思考実験の回答進捗：<strong>0 / ${THOUGHTS.length} 完了</strong>（選択すると、あなたの哲学的思考傾向が表示されます）</div>
+          <div>思考実験の回答進捗：<strong>0 / ${THOUGHTS.length} 完了</strong>（選択すると思考傾向を表示）</div>
         `;
         return;
       }
@@ -962,7 +962,7 @@
             </div>
           </div>
         `
-        : `<p style="margin:0;font-size:0.86rem;color:var(--ink-3);">上の選択肢から直感に近いものを1つ選ぶと、対応する哲学立場・反論の問い・各学派の比較解説が表示されます。</p>`;
+        : `<p style="margin:0;font-size:0.86rem;color:var(--ink-3);">直感に近い選択肢を1つ選ぶと、対応する哲学立場・反論の問い・各学派の比較が表示される</p>`;
 
       stageEl.innerHTML = `
         <div class="thought-meta-row">
@@ -1051,7 +1051,7 @@
       });
 
       if (!filtered.length) {
-        glossaryGrid.innerHTML = `<div class="empty-state">該当する用語がありません。</div>`;
+        glossaryGrid.innerHTML = `<div class="empty-state">該当する用語なし</div>`;
         return;
       }
 
@@ -1261,16 +1261,16 @@
     function renderResult() {
       const rate = score / pool.length;
       let rank = "アゴラの旅人";
-      let msg = "哲学の扉が開きました。哲学者事典や思考実験ラボを巡りながら、気になる問いを深めてみましょう。";
+      let msg = "哲学の入口に立った段階。哲学者事典や思考実験ラボで気になる問いを深める";
       if (rate >= 0.9) {
         rank = "知を愛する達人（フィロソフォス）";
-        msg = "圧巻の理解度です！ 東西の思想史と核心概念を自在に見渡せる深い教養をお持ちです。";
+        msg = "最高評価。東西の思想史と核心概念を自在に見渡せる";
       } else if (rate >= 0.7) {
         rank = "アカデメイアの賢者";
-        msg = "素晴らしい成績です！ 哲学史の流れと重要な概念がしっかり結びついています。";
+        msg = "高得点。哲学史の流れと重要概念が結びついている";
       } else if (rate >= 0.5) {
         rank = "対話の探究者";
-        msg = "着実に哲学の地図が見えてきています。用語辞典や思想系統図を見直すとさらに盤石になります。";
+        msg = "哲学の地図が見えてきた段階。用語辞典や思想系統図を見直すと定着する";
       }
 
       bodyEl.innerHTML = `
